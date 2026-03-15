@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd E:/viber-studio && npm install framer-motion clsx tailwind-merge)",
+      "Bash(mkdir -p E:/viber-studio/app/config && mkdir -p E:/viber-studio/app/components/magicui)",
+      "Bash(cd E:/viber-studio && npm run build 2>&1)",
+      "Bash(cd:*)",
+      "Bash(cp:*)"
+    ]
+  }
+}
